@@ -1,5 +1,5 @@
 ### NOME
-{Cadastro de turma}
+CDU_004 Cadastro de Turmas
 
 ### DESCRIÇÃO
 {Descrição de caso de uso}
@@ -9,15 +9,15 @@
 2. {Ator 2}
 
 ### PRÉ-CONDIÇÕES
-1. {Pré-condição 1} 
+1. {Pré-condição 1}
 2. {Pré-condição 2}
 
 ### FLUXO PRINCIPAL
-1. {Passo 1} 
+1. {Passo 1}
 2. {Passo 2}
-3. {Passo 3} 
+3. {Passo 3}
 
-### FLUXO DE ALTERNATIVOS
+### FLUXOS ALTERNATIVOS
 **Alternativa ao passo 1 - {Passo 1}**
 1. {Passo 1}
 2. {Passo 2}
@@ -34,7 +34,7 @@
 2. {Campo 2}
 3. {Campo 3}
 
-### REGRA DE NEGOCIO
+### REGRAS DE NEGÓCIO
 1. {Regra 1}
 2. {Regra 2}
 3. {Regra 3}

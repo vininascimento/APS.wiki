@@ -1,40 +1,34 @@
-### NOME
-{Cadastro de turma}
+# Sistema Acadêmico
 
-### DESCRIÇÃO
-{Descrição de caso de uso}
+## Cadastros
+ - [Cadastrar disciplina](Cadastrar-Disciplina)
+ - [Cadastrar professor](Cadastrar-Professor)
+ - [Cadastrar aluno](Cadastrar-Aluno)
+ - [Cadastrar responsável](Cadastrar-Responsavel)
+ - [Cadastrar turma](Cadastrar-Turma)
 
-### ATORES
-1. {Ator 1}
-2. {Ator 2}
+## Acadêmico
+ - [Enturmar aluno](Enturmar-Aluno)
+ - [Transferir aluno](Transferir-Aluno)
+ - [Digitar notas das avaliações](link)
+ - [Digitar notas dos trabalhos](link)
+ - [Consultar notas](link)
+ - [Consultar agenda das avaliações](link)
+ - [Agendar avaliação](link)
 
-### PRÉ-CONDIÇÕES
-1. {Pré-condição 1} 
-2. {Pré-condição 2}
+## Financeiro
+- [Gerar mensalidade](link)
+- [Imprimir carnê](link)
+- [Enviar carnê por e-mail](link)
+- [Consolidar extrato bancário](link)
+- [Cancelar mensalidade](link)
+- [Efetuar pagamento de mensalidade](link)
+- [Imprimir recibo de pagamento](link)
+- [Negociar mensalidade em atraso](link)
+- [Consultar extrato financeiro](link)
 
-### FLUXO PRINCIPAL
-1. {Passo 1} 
-2. {Passo 2}
-3. {Passo 3} 
-
-### FLUXO DE ALTERNATIVOS
-**Alternativa ao passo 1 - {Passo 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-**Alternativa ao passo 3 - {Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-### ESTRUTURA DE DADOS
-**{Entidade 1}**
-1. {Campo 1}
-2. {Campo 2}
-3. {Campo 3}
-
-### REGRA DE NEGOCIO
-1. {Regra 1}
-2. {Regra 2}
-3. {Regra 3}
+## Relatórios
+ - [Ficha financeira do aluno](link)
+ - [Ficha acadêmica do aluno](link)
+ - [Relação de alunos por turma](link)
+ - [Extrato financeiro de mensalidades](link)
