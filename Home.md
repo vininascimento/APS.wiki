@@ -3,7 +3,7 @@
 ## Cadastros
  - [Cadastrar disciplina](Cadastro-Disciplina)
  - [Cadastrar professor](Cadastro-Professor)
- - [Cadastrar aluno](Cadastrar-Aluno)
+ - [Cadastrar aluno](Cadastro-Alunos)
  - [Cadastrar responsável](Cadastrar-Responsavel)
  - [Cadastrar turma](Cadastrar-Turma)
 
