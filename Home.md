@@ -1,7 +1,7 @@
 # Sistema Acadêmico
 
 ## Cadastros
- - [Cadastrar disciplina](Cadastrar-Disciplina)
+ - [Cadastrar disciplina](Cadastrar-Disciplina)[https://github.com/vininascimento/APS/wiki/Cadastro-Disciplina]
  - [Cadastrar professor](Cadastrar-Professor)
  - [Cadastrar aluno](Cadastrar-Aluno)
  - [Cadastrar responsável](Cadastrar-Responsavel)
