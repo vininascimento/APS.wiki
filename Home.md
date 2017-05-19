@@ -6,6 +6,7 @@
  - [Cadastrar aluno](Cadastro-Alunos)
  - [Cadastrar responsável](Cadastrar-Responsavel)
  - [Cadastrar turma](Cadastrar-Turma)
+ - [Cadastrar Curso](Cadastro-Curso)
 
 ## Acadêmico
  - [Enturmar aluno](Enturmar-Aluno)
