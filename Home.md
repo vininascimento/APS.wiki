@@ -1,7 +1,7 @@
 # Sistema Acadêmico
 
 ## Cadastros
- - [Cadastrar disciplina] (Cadastro-Disciplina )
+ - [Cadastrar disciplina](Cadastro-Disciplina)
  - [Cadastrar professor](Cadastrar-Professor)
  - [Cadastrar aluno](Cadastrar-Aluno)
  - [Cadastrar responsável](Cadastrar-Responsavel)
