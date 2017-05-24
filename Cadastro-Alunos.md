@@ -7,6 +7,7 @@ Efetuar cadastro de Alunos no sistema
 ### PRÉ-CONDIÇÕES
 1. Ter executado CDU [Cadastrar Cursos](Cadastrar-Curso)
 2. Ter executado CDU [Cadastrar Disciplina](Cadastrar-Disciplina)
+3. Ter executado CDU [Cadastrar Responsável](Cadastro-Responsável)
 
 ### FLUXO PRINCIPAL
 1. Usuário acessa o link "Cadastro de turmas"
