@@ -7,7 +7,7 @@ Efetuar cadastro de Responsáveis no sistema
 ### PRÉ-CONDIÇÕES
 1. Ter executado CDU [Cadastrar Cursos](Cadastrar-Curso)
 2. Ter executado CDU [Cadastrar Disciplina](Cadastrar-Disciplina)
-2. Ter executado CDU [Cadastrar Aluno](Cadastro-aluno)
+2. Ter executado CDU [Cadastrar Aluno](Cadastro-alunos)
 
 ### FLUXO PRINCIPAL
 1. Usuário acessa o link "Cadastro de turmas"
