@@ -30,8 +30,7 @@ Efetuar cadastro de Disciplina no sistema
 ### ESTRUTURA DE DADOS
 **TURMA**
 1. NOME
-3. IDENTIFICADOR
-4. OBJETIVOS
+2. OBJETIVOS
 
 ### REGRAS DE NEGÓCIO
 1. RN1 - Validar nome do curso (tamanho mínimo, não permitir duplicado)
