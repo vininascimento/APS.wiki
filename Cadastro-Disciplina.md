@@ -2,15 +2,14 @@
 Efetuar cadastro de Disciplina no sistema
 
 ### ATORES
-1. Secretária
+1. Gestor
 
 ### PRÉ-CONDIÇÕES
-1. Ter executado CDU [Cadastrar Cursos](Cadastrar-Curso)
-2. Ter executado CDU [Cadastrar Disciplina](Cadastrar-Disciplina)
+1. Nenhuma
 
 ### FLUXO PRINCIPAL
-1. Usuário acessa o link "Cadastro de turmas"
-2. Sistema mostra consulta de turmas já cadastradas (Nome, Curso, Ano, Disciplina)
+1. Usuário acessa o link "Cadastro de Diciplina"
+2. Sistema mostra consulta de diciplinas já cadastradas
 3. Usuário clica no botão "Cadastrar"
 4. Sistema abre a tela de cadastro (conforme protótipo anexo)
 5. Usuário preenche as informações
@@ -20,22 +19,21 @@ Efetuar cadastro de Disciplina no sistema
 
 ### FLUXOS ALTERNATIVOS
 **Alternativa ao passo 7**
-1. Usuário não preenche nome da turma
+1. Usuário não preenche nome da diciplina
 2. Sistema valida RN1
 3. Sistema exibe mensagem "Nome da turma deve ter 5 caracteres"
 
-**Alternativa ao passo 3 - {Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+**Alternativa ao passo 6**
+1. Usuário preenche nome da diciplina com nome ja existente
+2. Sistema valida RN1
+3. Sistema exibe mensagem "Nome da turma deve ter 5 caracteres"
 
 ### ESTRUTURA DE DADOS
 **TURMA**
 1. NOME
-2. ANO
-3. SALA
-4. DISCIPLINA
-5. [CURSO](Cadastrar-Curso)
+2. CURSO
+3. IDENTIFICADOR
+4. OBJETIVOS
 
 ### REGRAS DE NEGÓCIO
-1. RN1 - Validar nome da turma (tamanho mínimo, não permitir duplicado)
+1. RN1 - Validar nome dA diciplina (tamanho mínimo, não permitir duplicado)
