@@ -45,10 +45,10 @@ Efetuar cadastro de Alunos no sistema
 **ALUNO**
 1. NOME
 2. CPF 
-3. Endereço **(requerido)**
-4. Cidade **(requerido)**
-5. Estado **(requerido)**
-6. Email **(requerido)**
+3. Endereço
+4. Cidade
+5. Estado 
+6. Email 
 7. Informações adicionais
 8. ANO
 9. SALA
