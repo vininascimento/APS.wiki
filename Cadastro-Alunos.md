@@ -5,8 +5,8 @@ Efetuar cadastro de Alunos no sistema
 1. Secretária
 
 ### PRÉ-CONDIÇÕES
-1. Ter executado CDU [Cadastrar Cursos](Cadastrar-Curso)
-2. Ter executado CDU [Cadastrar Disciplina](Cadastrar-Disciplina)
+1. Ter executado CDU [Cadastrar Cursos](Cadastro-Curso)
+2. Ter executado CDU [Cadastrar Disciplina](Cadastro-Disciplina)
 3. Ter executado CDU [Cadastrar Responsável](Cadastro-Responsável)
 
 ### FLUXO PRINCIPAL
