@@ -4,7 +4,7 @@
  - [Cadastrar disciplina](Cadastro-Disciplina)
  - [Cadastrar professor](Cadastro-Professor)
  - [Cadastrar aluno](Cadastro-Alunos)
- - [Cadastrar responsável](Cadastrar-Responsavel)
+ - [Cadastrar responsável](Cadastrar-Responsável)
  - [Cadastrar turma](Cadastrar-Turma)
  - [Cadastrar Curso](Cadastro-Curso)
 
