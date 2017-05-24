@@ -26,7 +26,7 @@ Efetuar cadastro de Disciplina no sistema
 **Alternativa ao passo 6**
 1. Usuário preenche nome da diciplina com nome ja existente
 2. Sistema valida RN1
-3. Sistema exibe mensagem "Nome da turma deve ter 5 caracteres"
+3. Sistema exibe mensagem "Nome do diciplina deve ter 5 caracteres"
 
 ### ESTRUTURA DE DADOS
 **TURMA**
