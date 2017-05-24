@@ -2,11 +2,10 @@
 Efetuar cadastro de Disciplina no sistema
 
 ### ATORES
-1. Secretária
+1. Gestor
 
 ### PRÉ-CONDIÇÕES
-1. Ter executado CDU [Cadastrar Cursos](Cadastrar-Curso)
-2. Ter executado CDU [Cadastrar Disciplina](Cadastrar-Disciplina)
+1. Nenhuma
 
 ### FLUXO PRINCIPAL
 1. Usuário acessa o link "Cadastro de curso"
@@ -20,9 +19,13 @@ Efetuar cadastro de Disciplina no sistema
 
 ### FLUXOS ALTERNATIVOS
 **Alternativa ao passo 7**
-1. Usuário não preenche nome da turma
+1. Usuário não preenche nome do Curso
 2. Sistema valida RN1
-3. Sistema exibe mensagem "Nome da turma deve ter 5 caracteres"
+3. Sistema exibe mensagem "Nome da Curso deve ter 5 caracteres"
+
+**Alternativa ao passo 6**
+1. Usuário preenche nome do Curso com nome ja existente
+2. Sistema valida RN1
 
 ### ESTRUTURA DE DADOS
 **TURMA**
@@ -33,4 +36,4 @@ Efetuar cadastro de Disciplina no sistema
 5. [CURSO](Cadastrar-Curso)
 
 ### REGRAS DE NEGÓCIO
-1. RN1 - Validar nome da turma (tamanho mínimo, não permitir duplicado)
+1. RN1 - Validar nome do curso (tamanho mínimo, não permitir duplicado)
