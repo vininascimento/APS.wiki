@@ -34,7 +34,7 @@ Efetuar cadastro de turmas no sistema
 2. ANO
 3. SALA
 4. DISCIPLINA
-5. [CURSO](Cadastrar-Curso)
+5. CURSO
 
 ### REGRAS DE NEGÓCIO
 1. RN1 - Validar nome da turma (tamanho mínimo, não permitir duplicado)
