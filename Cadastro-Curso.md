@@ -28,9 +28,10 @@ Efetuar cadastro de Disciplina no sistema
 2. Sistema valida RN1
 
 ### ESTRUTURA DE DADOS
-**TURMA**
+**CURSO**
 1. NOME
 2. OBJETIVOS
+3. COORDENADOR
 
 ### REGRAS DE NEGÓCIO
 1. RN1 - Validar nome do curso (tamanho mínimo, não permitir duplicado)
