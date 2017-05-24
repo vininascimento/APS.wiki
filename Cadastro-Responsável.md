@@ -40,4 +40,4 @@ Efetuar cadastro de Responsáveis no sistema
 5. CURSO
 
 ### REGRAS DE NEGÓCIO
-1. RN1 - Validar nome da responsavel (tamanho mínimo, não permitir duplicado)
+1. RN1 - Validar nome do responsavel (tamanho mínimo, não permitir duplicado)
