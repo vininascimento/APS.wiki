@@ -37,6 +37,10 @@ Efetuar cadastro de Alunos no sistema
 1. Marcar que o aluno será responsável por si
 2. Os campos comuns entre Responsável e aluno devem ser preenchidos automaticamente
 
+**Alternativa ao passo 6**
+1. Usuário preenche nome do aluno que ja é existente
+2. Sistema valida RN1
+
 ### ESTRUTURA DE DADOS
 **ALUNO**
 1. NOME
