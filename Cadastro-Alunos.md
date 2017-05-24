@@ -24,18 +24,34 @@ Efetuar cadastro de Alunos no sistema
 2. Sistema valida RN1
 3. Sistema exibe mensagem "Nome da turma deve ter 5 caracteres"
 
-**Alternativa ao passo 3 - {Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+**Alternativa ao passo 3**
+1. Marcar que o aluno não será responsável por si
+2. Deve validar RDN 1
+
+**Alternativa ao passo 3**
+1. Selecionar turma com capacidade máxima
+2. Deve validar RDN 2
+
+**Alternativa ao passo 3**
+1. Marcar que o aluno será responsável por si
+2. Os campos comuns entre Responsável e aluno devem ser preenchidos automaticamente
 
 ### ESTRUTURA DE DADOS
-**TURMA**
+**ALUNO**
 1. NOME
-2. ANO
-3. SALA
-4. DISCIPLINA
-5. [CURSO](Cadastrar-Curso)
+2. CPF 
+3. Endereço **(requerido)**
+4. Cidade **(requerido)**
+5. Estado **(requerido)**
+6. Email **(requerido)**
+7. Informações adicionais
+8. ANO
+9. SALA
+10. DISCIPLINA
+11. CURSO
+12. RESPONSÁVEL
+
 
 ### REGRAS DE NEGÓCIO
-1. RN1 - Validar nome da turma (tamanho mínimo, não permitir duplicado)
+1. RDN 1 - O aluno pode ser seu próprio responsável, caso sua idade seja superior a 18 anos
+2. RDN 2 - O aluno nunca poderá ser inserido em uma turma com a capacidade máxima atingida
