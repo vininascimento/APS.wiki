@@ -13,7 +13,7 @@
  - [Transferir aluno](Transferir-Aluno)
  - [Digitar notas das avaliações](link)
  - [Digitar notas dos trabalhos](link)
- - [Consultar notas](link)
+ - [Consultar notas](consultar-notas)
  - [Consultar diario da classe](consulta-diario-da-classe)
  - [Agendar avaliação](agendar-avaliacao)
 
