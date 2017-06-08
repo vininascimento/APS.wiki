@@ -18,7 +18,7 @@
  - [Agendar avaliação](link)
 
 ## Financeiro
-- [ Cadastrar bolsa de estudo para aluno] (cadastro de bolsa)
+- [Cadastrar bolsa de estudo para aluno](cadastro de bolsa)
 - [Gerar mensalidade](link)
 - [Imprimir carnê](link)
 - [Enviar carnê por e-mail](link)
