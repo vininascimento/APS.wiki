@@ -14,7 +14,7 @@
  - [Digitar notas das avaliações](link)
  - [Digitar notas dos trabalhos](link)
  - [Consultar notas](link)
- - [Consultar diario da classe](colsulta-diario-da-classe)
+ - [Consultar diario da classe](consulta-diario-da-classe)
  - [Agendar avaliação](link)
 
 ## Financeiro
