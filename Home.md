@@ -15,7 +15,7 @@
  - [Digitar notas dos trabalhos](link)
  - [Consultar notas](link)
  - [Consultar diario da classe](consulta-diario-da-classe)
- - [Agendar avaliação](link)
+ - [Agendar avaliação](agendar-avaliacao)
 
 ## Financeiro
 - [Cadastrar bolsa de estudo para aluno](cadastro-de-bolsa)
